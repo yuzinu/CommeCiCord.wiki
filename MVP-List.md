@@ -1,5 +1,3 @@
-CommeCiCord, a [Discord](http://www.discord.com) clone, is a text and voice chat application. It allows users to create and join servers that host communities for friends, games, fandoms, etc. where they are able to chat with each other.
-
 ### 1. Hosting on Heroku (9/21/2020, 1 day)
 
 ### 2. User Authentication (9/22/2020, 1 day)
